@@ -1,0 +1,19 @@
+# HOME Info stored on github
+Site for information on [git](gitonvscode), servers, linux, vscode, backups, cron and other tools used in creating apps and servers. 
+
+- [git on vscode](gitonvscode)
+- [servers](servers)
+  - hudsonPV 4-80 198.23.148.137
+  - [racknerdSB](racknerd) 2-25 107.175.134.21
+  - vpsdimeApps 2-30 104.237.8.53
+  - SBiniz 2-75 162.217.250.109
+- [linux](linux)
+- [vscode](vscode) 
+- [backups](backups) 
+- [cron](cron) 
+- [ssh scp rsych](sshScpRsynch) 
+- [ssl](ssl) 
+- [nginx](nginx)
+- [mysql](mysql)
+
+## [log](log)  
