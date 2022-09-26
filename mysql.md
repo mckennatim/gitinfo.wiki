@@ -35,6 +35,8 @@ sudo ln -s /usr/share/phpMyAdmin/ /var/www/html/phpmyadmin
     FLUSH PRIVILEGES;
 
     GRANT ALL PRIVILEGES ON `%`.* TO 'root'@'localhost';
+    GRANT ALL PRIVILEGES ON `%`.* TO 'tim'@'%';
+    GRANT ALL PRIVILEGES ON *.* TO 'tim'@'%';
     
 
     CREATE USER 'tim'@'localhost' IDENTIFIED BY 'xxxxx';
@@ -50,3 +52,27 @@ sudo ln -s /usr/share/phpMyAdmin/ /var/www/html/phpmyadmin
     sudo systemctl start mysql
 
     NOTE: root access through phpmyadmin does not work on racknerd
+
+    GRANT ALL PRIVILEGES ON *.* TO 'tim'@'%' WITH GRANT OPTION;
+
+    ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'n';
+
+    ALTER USER 'root'@'localhost' IDENTIFIED WITH auth_socket BY 'n';
+
+
+    root@SBSiniz:~# mysqldump -u root -p --opt geniot > geniot.sql
+    scp geniot.sql root@sitebuilt.net:~/
+
+    mysql -u root -p geniot < /root/geniot.sql
+
+
+    root@SBSiniz:~# mysqldump -u root -p --opt timecards > timecards.sql
+    scp timecards.sql root@sitebuilt.net:~/
+
+    mysql -u root -p timecards < /root/timecards.sql
+
+    
+    mongodump
+    scp -r dump/ root@sitebuilt.net:~/
+    
+    mongorestore  dump/
