@@ -14,3 +14,5 @@ copy sites-available from sitebuilt.net(old) to 107.75.134.21 keeping default an
 
 sudo mongodump --db soauth --out /var/backups/mongo/$(date +'%m-%d-%y')
 sudo mongodump --db demiot --out /var/backups/mongo/$(date +'%m-%d-%y')
+
+sudo scp -r /home/services/iot/broker/node_modules root@107.175.134.21:/home/services/iot/broker

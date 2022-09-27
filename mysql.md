@@ -76,3 +76,26 @@ sudo ln -s /usr/share/phpMyAdmin/ /var/www/html/phpmyadmin
     scp -r dump/ root@sitebuilt.net:~/
     
     mongorestore  dump/
+
+
+    info:    Forever processing file: index.js
+(node:175805) Warning: Accessing non-existent property 'padLevels' of module exports inside circular dependency
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:175805) Warning: Accessing non-existent property 'padLevels' of module exports inside circular dependency
+    at Object.onceWrapper (node:events:628:26) {
+  code: 'ER_NOT_SUPPORTED_AUTH_MODE',
+  errno: 1251,
+  sqlMessage: 'Client does not support authentication protocol requested by server; consider upgrading MySQL client',
+  sqlState: '08004',
+  fatal: true
+}
+2022-09-26T14:34:24+0100 <log> index.js:26 () authorized =  false ,appid = CYURD118
+2022-09-26T14:34:24+0100 <log> index.js:27 () tim@sitebuilt.net geniot
+2022-09-26T14:34:24+0100 <log> index.js:31 () undefined
+2022-09-26T14:34:27+0100 <log> index.js:17 (Server.authenticate) CYURD006
+2022-09-26T14:34:27+0100 <log> mysqldb.js:13 (Object.dbAuth) CYURD006 tim@sitebuilt.net geniot
+is a device
+2022-09-26T14:34:27+0100 <log> mysqldb.js:17 (Query.<anonymous>) SELECT devid, devpwd, owner FROM devs WHERE devid='CYURD006'
+2022-09-26T14:34:27+0100 <log> mysqldb.js:18 (Query.<anonymous>) undefined
+2022-09-26T14:34:27+0100 <log> mysqldb.js:19 (Query.<anonymous>) Error: Cannot enqueue Query after fatal error.
+    at Protocol._validateEnqueue (/home/services/iot/broker/node_modules/mysql/lib/prot
