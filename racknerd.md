@@ -16,3 +16,9 @@ sudo mongodump --db soauth --out /var/backups/mongo/$(date +'%m-%d-%y')
 sudo mongodump --db demiot --out /var/backups/mongo/$(date +'%m-%d-%y')
 
 sudo scp -r /home/services/iot/broker/node_modules root@107.175.134.21:/home/services/iot/broker
+
+sudo scp -r /var/backups/s3/mongo root@107.175.134.21:/var/backups/s3
+
+sudo scp -r /usr/local/lib/tm/scripts/vendor root@107.175.134.21:/usr/local/lib/tm/scripts
+
+rsync -avz /var/lib/mysql/* root@apps.sitebuilt.net:/var/backups/sitebuilt/mysql

@@ -63,13 +63,13 @@ sudo ln -s /usr/share/phpMyAdmin/ /var/www/html/phpmyadmin
     root@SBSiniz:~# mysqldump -u root -p --opt geniot > geniot.sql
     scp geniot.sql root@sitebuilt.net:~/
 
-    mysql -u root -p geniot < /root/geniot.sql
+    mysql -u tim -p geniot < /root/geniot.sql
 
 
     root@SBSiniz:~# mysqldump -u root -p --opt timecards > timecards.sql
     scp timecards.sql root@sitebuilt.net:~/
 
-    mysql -u root -p timecards < /root/timecards.sql
+    mysql -u tim -p timecards < /root/timecards.sql
 
     
     mongodump
@@ -99,3 +99,6 @@ is a device
 2022-09-26T14:34:27+0100 <log> mysqldb.js:18 (Query.<anonymous>) undefined
 2022-09-26T14:34:27+0100 <log> mysqldb.js:19 (Query.<anonymous>) Error: Cannot enqueue Query after fatal error.
     at Protocol._validateEnqueue (/home/services/iot/broker/node_modules/mysql/lib/prot
+
+
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'nji9ol';    

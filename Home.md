@@ -3,6 +3,7 @@ Site for information on [git](gitonvscode), servers, linux, vscode, backups, cro
 
 - [git on vscode](gitonvscode)
 - [servers](servers)
+  - [wsl2](wsl2)
   - hudsonPV 4-80 198.23.148.137
   - [racknerdSB](racknerd) 2-25 107.175.134.21
   - vpsdimeApps 2-30 104.237.8.53
@@ -20,5 +21,9 @@ Site for information on [git](gitonvscode), servers, linux, vscode, backups, cro
 
 ## apps
  - [services](services)
+
+## technology
+### iot
+ -[mesh networks](mesh) 
 
 ## [log](log)   
