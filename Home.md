@@ -26,5 +26,6 @@ Site for information on [git](gitonvscode), servers, linux, vscode, backups, cro
 ### iot
  - [mesh networks](mesh) 
  - [OTA](ota)
+ - [React & SocketIO](react)
 
 ## [log](log)   
