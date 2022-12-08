@@ -5,6 +5,7 @@ back to [home](Home)
 - [esp32-wireless-mesh-made-easy-with-painlessmesh-part-1](https://www.hackster.io/davidefa/esp32-wireless-mesh-made-easy-with-painlessmesh-part-1-f716f5)
 - [painlessMesh gitlab](https://gitlab.com/painlessMesh/painlessMesh)
 - [random nerd painlessMesh](https://randomnerdtutorials.com/esp-mesh-esp32-esp8266-painlessmesh/)
+- [another painless mesh demo](https://circuitdigest.com/microcontroller-projects/how-to-configure-an-esp-mesh-network-using-arduino-ide-to-communicate-between-esp32-esp8266-and-nodemcu)
 - [painlessMesh github](https://github.com/gmag11/painlessMesh)
 - [painlessMeshMqttGateway](https://github.com/latonita/painlessMeshMqttGateway)
 
