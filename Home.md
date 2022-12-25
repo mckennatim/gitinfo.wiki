@@ -24,6 +24,7 @@ Site for information on [git](gitonvscode), servers, linux, vscode, backups, cro
 
 ## technology
 ### iot
+ - [esp](esp)
  - [mesh networks](mesh) 
  - [OTA](ota)
  - [React & SocketIO](react)
