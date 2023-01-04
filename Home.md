@@ -24,8 +24,9 @@ Site for information on [git](gitonvscode), servers, linux, vscode, backups, cro
 
 ## technology
 ### iot
+articles
  - [adafruit blog](https://blog.adafruit.com/2022/10/05/the-matter-1-0-internet-of-things-standard-is-finalized-what-next-iot-internetofthings-verge/)
-
+tech
  - [esp](esp)
  - [mesh networks](mesh) 
  - [OTA](ota)
