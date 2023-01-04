@@ -8,7 +8,7 @@ back to [home](Home)
 - [another painless mesh demo](https://circuitdigest.com/microcontroller-projects/how-to-configure-an-esp-mesh-network-using-arduino-ide-to-communicate-between-esp32-esp8266-and-nodemcu)
 - [painlessMesh github](https://github.com/gmag11/painlessMesh)
 - [painlessMeshMqttGateway](https://github.com/latonita/painlessMeshMqttGateway)-
-- [Thread and Matter](thread and matter)
+- [Thread and Matter](threadmatter)
 
 
 
