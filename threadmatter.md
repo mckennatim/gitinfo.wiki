@@ -1,6 +1,11 @@
 
 [backto Mesh](mesh)
 # thread and matter
-
+articles
 - [matter verge](https://www.theverge.com/23513535/matter-smart-home-device-testing-eve-google-apple-samsung)
 - [thread verge](https://www.theverge.com/23165855/thread-smart-home-protocol-matter-apple-google-interview)
+
+tech
+- [expressif thread](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/network/esp_openthread.html)
+- [OpenThread API](https://openthread.io/reference)
+- [expressif matter](https://www.espressif.com/en/solutions/device-connectivity/esp-matter-solution)
