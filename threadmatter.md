@@ -2,7 +2,8 @@
 [backto Mesh](mesh)
 # thread and matter
 articles
-- [matter verge](https://www.theverge.com/23513535/matter-smart-home-device-testing-eve-google-apple-samsung)
+- [matter verge 12/20/22](https://www.theverge.com/23513535/matter-smart-home-device-testing-eve-google-apple-samsung)
+- [matter verge 10/20/22](https://www.theverge.com/2022/10/4/23386883/matter-smart-home-standard-apple-google-launch)
 - [thread verge](https://www.theverge.com/23165855/thread-smart-home-protocol-matter-apple-google-interview)
 
 tech
