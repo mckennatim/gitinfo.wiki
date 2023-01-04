@@ -9,5 +9,5 @@ tech
 - [expressif thread](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/network/esp_openthread.html)
 - [OpenThread API](https://openthread.io/reference)
 - [expressif matter](https://www.espressif.com/en/solutions/device-connectivity/esp-matter-solution)
- - [blog post](https://www.espressif.com/en/news/Matter_on_ESP32)
+  - [blog post](https://www.espressif.com/en/news/Matter_on_ESP32)
 - [arduino matter](https://github.com/jakubdybczak/esp32-arduino-matter)
