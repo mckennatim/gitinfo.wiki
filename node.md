@@ -7,6 +7,7 @@ https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubunt
 ## nvm
 
 root@mom:/home/tim/www/hooks3# nvm ls
+<
        v14.15.4
 ->      v19.4.0
 default -> node (-> v19.4.0)
@@ -22,4 +23,4 @@ lts/dubnium -> v10.24.1 (-> N/A)
 lts/erbium -> v12.22.12 (-> N/A)
 lts/fermium -> v14.21.2 (-> N/A)
 lts/gallium -> v16.19.0 (-> N/A)
-lts/hydrogen -> v18.13.0 (-> N/A)
+lts/hydrogen -> v18.13.0 (-> N/A)>
