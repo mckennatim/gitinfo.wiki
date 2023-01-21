@@ -5,9 +5,9 @@
 https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04
 
 ## nvm
-hooks2, hooks3, reactV17 are built on node v15.5.4
+hooks2, hooks3, reactV17 are built on node v15.5.4 needs npm v 6.14.10
 
-reactV18 node V19.4.0
+reactV18 node V19.4.0 npm v9.3.1
 
 root@mom:/home/tim/www/hooks3# nvm ls
 
