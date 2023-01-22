@@ -4,7 +4,16 @@ Every few years you need to update all your packages and modify how you build pr
 
 ## useful tools and subtasks
 * `npm npm-update`: to update package.json to all the latest package release versions
-* [npm depcheck](https://www.npmjs.com/package/depcheck) for analyzing the dependencies in a project
+* [npm depcheck:](https://www.npmjs.com/package/depcheck) for analyzing the dependencies in a project
 
-## refs 1/22/23
+## log
+### 1/23/23
+set up this page. 
+
+Continue to work on minimum viable mqtt client and minimally viable zone-timer
+
+* `hooks2` seems to be the best working stack for iot. Uses node v14.15.4 (npm v6.14.10), react@16.12.0, @babel@7.8.3 and webpack@4.41.5. MQTT runs as does range-timer.
+* `v17` has no iot and was used to selectively update parts of the tcard app
+* `v18` is a not complete updated stack. As of 1/22/23 only iot/wsclient compiles. I has basic react, routing and screen-size-detection/multiple-panes using history and context. The intent is to cerate a minimally viable wsmqtt client here
+
 https://javascript.plainenglish.io/learn-5-optimization-tips-for-webpack-step-by-step-cc81eb41a1c7 
