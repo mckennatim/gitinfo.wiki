@@ -8,7 +8,7 @@ Every few years you need to update all your packages and modify how you build pr
 
 ## useful tools and subtasks
 * `npm npm-update`: to update package.json to all the latest package release versions
-* [npm depcheck:](https://www.npmjs.com/package/depcheck) for analyzing the dependencies in a project
+* [npx depcheck:](https://www.npmjs.com/package/depcheck) for analyzing the dependencies in a project
 
 ## updating @mckennatim libraries
 
