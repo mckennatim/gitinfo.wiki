@@ -23,7 +23,7 @@ Continue to work on minimum viable mqtt client and minimally viable zone-timer
 
 * `hooks2` seems to be the best working stack for iot. Uses node v14.15.4 (npm v6.14.10), react@16.12.0, @babel@7.8.3 and webpack@4.41.5. MQTT runs as does range-timer.
 * `v17` has no iot and was used to selectively update parts of the tcard app
-* `v18` is a not complete updated stack. As of 1/22/23 only iot/wsclient compiles. I has basic react, routing and screen-size-detection/multiple-panes using history and context. The intent is to cerate a minimally viable wsmqtt client here
+* `v18` is a not complete updated stack. As of 1/22/23 only iot/wsclient compiles. I has basic react, routing and screen-size-detection/multiple-panes using history and context. The intent is to cerate a minimally viable wsmqtt client here. None of the tcard apps will run here as material ui won't work with v18.
 
 ## refs
 
