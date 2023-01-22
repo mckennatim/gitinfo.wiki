@@ -16,4 +16,6 @@ Continue to work on minimum viable mqtt client and minimally viable zone-timer
 * `v17` has no iot and was used to selectively update parts of the tcard app
 * `v18` is a not complete updated stack. As of 1/22/23 only iot/wsclient compiles. I has basic react, routing and screen-size-detection/multiple-panes using history and context. The intent is to cerate a minimally viable wsmqtt client here
 
+## refs
+
 https://javascript.plainenglish.io/learn-5-optimization-tips-for-webpack-step-by-step-cc81eb41a1c7 
