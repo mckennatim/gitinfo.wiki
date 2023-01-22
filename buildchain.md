@@ -6,6 +6,11 @@ Every few years you need to update all your packages and modify how you build pr
 * `npm npm-update`: to update package.json to all the latest package release versions
 * [npm depcheck:](https://www.npmjs.com/package/depcheck) for analyzing the dependencies in a project
 
+## updating @mckennatim libraries
+
+1. copy the es6 src directory to a directory in /iot
+2. replace references to the npm package with an import from 
+
 ## log
 ### 1/23/23
 set up this page. 
