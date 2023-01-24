@@ -36,3 +36,5 @@ Continue to work on minimum viable mqtt client and minimally viable zone-timer
 https://javascript.plainenglish.io/learn-5-optimization-tips-for-webpack-step-by-step-cc81eb41a1c7 
 
 https://betterprogramming.pub/how-to-create-and-publish-react-typescript-npm-package-with-demo-and-automated-build-80c40ec28aca#b9e9
+
+https://snyk.io/blog/best-practices-create-modern-npm-package/
