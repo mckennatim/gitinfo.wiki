@@ -18,6 +18,8 @@ Running `git.sh 00-tag` which is globally available and lives in /home/tim/.scri
 2. replace references to the npm package with an import from 
 
 ## log
+### 1/24/23
+v18 stack has 0 vulnerabilities and iot/wsclient compiles and runs in th browser connection to the server and the mqtt broker
 ### 1/23/23
 set up this page. 
 
