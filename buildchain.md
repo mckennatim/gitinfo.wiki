@@ -1,3 +1,5 @@
+< [home](home)
+
 # js webpack babel ts react node npm build chains
 
 Every few years you need to update all your packages and modify how you build projects. Past working build environments include `spa`, `spa1`, `hooks`, `hooks2`, and partially working build environments include `hooks3' `v17` and `v18`. Most articles create one build environment with its own node_modules for each project. I prefer creating multiple projects on top of one master package.json and node_modules shared by all projects. 
