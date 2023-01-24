@@ -2,6 +2,8 @@
 
 Every few years you need to update all your packages and modify how you build projects. Past working build environments include `spa`, `spa1`, `hooks`, `hooks2`, and partially working build environments include `hooks3' `v17` and `v18`. Most articles create one build environment with its own node_modules for each project. I prefer creating multiple projects on top of one master package.json and node_modules shared by all projects. 
 
+Running `git.sh 00-tag` which is globally available and lives in /home/tim/.scripts updates git, pushes to github and makes a copy of essential files to `tags/00-tag` 
+
 ## managing node and nvm versions for stack
 1. put an .nvmrc file in the root of the stack with just a sting like `v19.4.0`
 2. before running an npm script for a project, run `nvm use` to grab that node version along with its correct npm version
