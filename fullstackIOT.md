@@ -16,4 +16,6 @@ Is comprised of
 
 [FrontEnd](https://github.com/mckennatim/v18/blob/main/iot/README.md) (/home/tim/www/react/v18/iot) replacing of navigo and redux with context and history for a more responsive/multipane setup. No longer using the mqtt-hooks in the npm repo.
 
+`Authentication Signin` - Either figure out a way to use a hooks2/iot/signin from /v18/iot and similar in production, OR add signin within every app.
+
 
