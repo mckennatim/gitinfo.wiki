@@ -23,8 +23,14 @@ Site for information on [git](gitonvscode), servers, linux, vscode, backups, cro
  - [services](services)
  - [js webpack react babel ts build chains](buildchain)
  - [iot apps](iotapps)
+## fullstack
+ - auth
+ - [iot](fullstackIOT)
+ - timecards stuff2get
+
 ## technology
 ### iot
+
 articles
  - [adafruit blog](https://blog.adafruit.com/2022/10/05/the-matter-1-0-internet-of-things-standard-is-finalized-what-next-iot-internetofthings-verge/)
 
