@@ -14,6 +14,6 @@ Is comprised of
 
 [ESP](https://github.com/mckennatim/iot3/blob/main/my/description.md) (e:/fs/iot3) for better recovery from loss of wifi and to drop back to default code when not connected 
 
-[FrontEnd](https://github.com/mckennatim/v18/blob/main/iot/README.md) (/home/tim/www/react/v18/iot) 
+[FrontEnd](https://github.com/mckennatim/v18/blob/main/iot/README.md) (/home/tim/www/react/v18/iot) replacing of navigo and redux with context and history for a more responsive/multipane setup. No longer using the mqtt-hooks in the npm repo.
 
 
