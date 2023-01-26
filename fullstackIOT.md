@@ -2,7 +2,7 @@
 # the IOT fullstack
 
 Is comprised of
-- ESP C++ code on devices
+- ESP C++ code on devices (e:/fs/iot3)
 - MQTT broker (nginx node)
 - Express server (nginx node)
 - MYSQL database
@@ -10,3 +10,8 @@ Is comprised of
 - Authentication Shared by all iot apps and regular apps
 - FrontEnd Apps (react)
  
+## incremental improvement 1/23
+
+[ESP](https://github.com/mckennatim/iot3/blob/main/my/description.md) (e:/fs/iot3) for better recovery from loss of wifi and to drop back to default code when not connected 
+
+
