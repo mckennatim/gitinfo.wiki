@@ -18,4 +18,9 @@ Is comprised of
 
 `Authentication Signin` - Either figure out a way to use a hooks2/iot/signin from /v18/iot and similar in production, OR add signin within every app.
 
+## config
+for each dev
+
+
+
 
