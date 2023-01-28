@@ -18,7 +18,12 @@ Is comprised of
 
 `Authentication Signin` - Either figure out a way to use a hooks2/iot/signin from /v18/iot and similar in production, OR add signin within every app.
 
-## config
+## ### steps to begin a project
+
+1. select a device id that hasn't been used
+1. create a project name and a `fs/iot3/my/conf` directory named <DEVID><APPID> with the typical 4 files CONFIG.cpp, CONFIG.h <DEVID><APPID>.json and .md files
+1. 
+
 - for each device assign and name your inputs 
 
 
