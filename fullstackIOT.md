@@ -18,13 +18,49 @@ Is comprised of
 
 `Authentication Signin` - Either figure out a way to use a hooks2/iot/signin from /v18/iot and similar in production, OR add signin within every app.
 
-## ### steps to begin a project
+## steps to begin a project
+in the IOTstack
+- Have the most recent, `my` project config that compiles and runs and does most of the things you need in the `my` folder. 
+  - `COMPILE AND RUN IT` for each device
+- In the current IOT device stack's  `fs/iot3/my/conf`' add a direcotry ###`APPID` containing a directory for every processor used <DEVID> (containing CONFIG.cpp, CONFIG.h files for that device) plus an `APPID`.md and `APPID`.json. Copy CONFIG.cpp and CONFIG.h from my/srs to `my/conf/###APPID/DEVID`
+- Write a project description narrative and identify an `DEVID` for the ESP `DEVIDS` needed, the inputs and outputs for for each device and an `APPID`. Covert description to json file
 
-1. select a device id that hasn't been used
-1. create a project name and a `fs/iot3/my/conf` directory named <DEVID><APPID> with the typical 4 files CONFIG.cpp, CONFIG.h <DEVID><APPID>.json and .md files
+
+      { 
+        "devs": { 
+          "CYURD127": [
+            {
+              "sr": 0,
+              "label": "contact" ,
+              "desc": "input D5: J10 ",
+              "io": "input",
+              "port": "D4",
+              "srtype": "se"
+            },
+            {
+              "sr": 1,
+              "label": "redLED",
+              "desc": "output D8: p2 ",
+              "io": "output",
+              "port": "D8",
+              "srtype": "se"
+            }
+          ]
+        }
+
+in the conf, for each devid in `APPID`.json create a `CONFIG`
+
+
+    /*PORTS for the index of the array == the sr#*/
+    const ports_t ports {
+      {D4, INPUT},
+      {D8, OUTPUT},
+      {D7, OUTPUT},
+      {D6, OUTPUT},
+      {D2, OUTPUT},
+    }
+
 1. 
-
-- for each device assign and name your inputs 
 
 
 
