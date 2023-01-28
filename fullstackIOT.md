@@ -21,7 +21,7 @@ Is comprised of
 ## steps to begin a project
 in the IOTstack
 - Have the most recent, `my` project config that compiles and runs and does most of the things you need in the `my` folder. 
-  - `COMPILE AND RUN IT` for each device
+  - `COMPILE AND RUN` oneof the apps that uses that device. Repeat for each device. On the Serial.monitor the app should have requested the time and gotten it back.
 - In the current IOT device stack's  `fs/iot3/my/conf`' add a direcotry ###`APPID` containing a directory for every processor used <DEVID> (containing CONFIG.cpp, CONFIG.h files for that device) plus an `APPID`.md and `APPID`.json. Copy CONFIG.cpp and CONFIG.h from my/srs to `my/conf/###APPID/DEVID`
 - Write a project description narrative and identify an `DEVID` for the ESP `DEVIDS` needed, the inputs and outputs for for each device and an `APPID`. Covert description to json file
 
@@ -48,7 +48,7 @@ in the IOTstack
           ]
         }
 
-in the conf, for each devid in `APPID`.json create a `CONFIG`
+CONFIF.cpp and CONFIG.h will need to be modified
 
 
     /*PORTS for the index of the array == the sr#*/
@@ -60,9 +60,15 @@ in the conf, for each devid in `APPID`.json create a `CONFIG`
       {D2, OUTPUT},
     }
 
-1. 
+The project must mvp be set up in the database
 
 
 
 
+The project app needs to get mvp setup on the frontend.
 
+
+Check that there is full mqtt communication on the mvp before you go 
+build out the changes for this project
+
+Rinse, wash, repeat from IOT to frontend.
