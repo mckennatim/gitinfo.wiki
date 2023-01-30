@@ -2,7 +2,7 @@
 
 # mysql
 
-For MYSQL-vscode on sitebuilt.net user = tim
+**For MYSQL-vscode on sitebuilt.net user = tim**
 
 changing password
 
