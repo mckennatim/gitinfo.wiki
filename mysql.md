@@ -2,6 +2,8 @@
 
 # mysql
 
+For MYSQL-vscode on sitebuilt.net user = tim
+
 changing password
 
 https://www.techrepublic.com/article/how-to-set-change-and-recover-a-mysql-root-password/
