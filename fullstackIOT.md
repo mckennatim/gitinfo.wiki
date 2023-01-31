@@ -36,15 +36,41 @@ As soon as you change the devid the ability to connect to MQTT is compromised.(D
     char mqtt_server[60]="sitebuilt.net";
     char mqtt_port[6]="1884";
 
-In order to connect to MQTT, this info must be in the MYSQL geniot database devs table
+In order to connect to MQTT, this minumum info must be in the MYSQL `geniot` database `devs` table
 
-INSERT INTO `devs` (`id`, `devid`, `owner` `devpwd`, `locid`, `description`) VALUES (NULL, 'CYURD127', 
-'tim@sitebuilt.net',
-'geniot',
-'255ChestnutAve',
-'doorStrike with strike RGB LEDs and contacts. Part of entry system project that has doorbells, camera and aprtment UI.'
-)
+    INSERT INTO `devs` (`id`, `devid`, `owner` `devpwd`, `locid`, `description`) VALUES (NULL, 'CYURD127', 
+    'tim@sitebuilt.net',
+    'geniot',
+    '255ChestnutAve',
+    'doorStrike with strike RGB LEDs and contacts. Part of entry system project that has doorbells, camera and aprtment UI.'
+    )
 
+Every device has to be somewhere. The locid is required but not by the device code.
+
+`COMPILE AND RUN` before the table insert will stall at the MQTT connection
+
+`COMPILE AND RUN` after the table insert shoud take you to the time and date payload.
+
+### Apps need users and locations
+Select one of the `appids` that will use this device. Let the database know at least one app_loc_user combination. 
+
+    INSERT INTO `app_loc_user` (`id`, `appid`, `user` `role`) VALUES (NULL,
+    'doorStrike'
+    'tim@sitebuilt.net',
+    '255ChestnutAve',
+    'admin'
+    );
+
+Now the `doorStrike` app will show up in the `255ChestnutAve` list for `tim@siitebuilt.net.
+
+Do additional inserts to allow that app to run in other locations and/or by other users
+
+    INSERT INTO `app_loc_user` (`id`, `appid`, `user` `role`) VALUES (NULL,
+    'doorStrike'
+    'mckenna.tim@gmail.com',
+    '255ChestnutAve',
+    'admin'
+    );
 
 - Write a project description narrative and identify an `DEVID` for the ESP `DEVIDS` needed, the inputs and outputs for for each device and an `APPID`. Covert description to json file
 
@@ -72,15 +98,6 @@ INSERT INTO `devs` (`id`, `devid`, `owner` `devpwd`, `locid`, `description`) VAL
         }
 
 CONFIF.cpp and CONFIG.h will need to be modified
-
-
-    /*SERVER dev extern device variables*/
-    bool haywifi=true;
-    char devid[9]="CYURD126";
-    char owner[254]="tim@sitebuilt.net";
-    char pwd[24]="geniot";
-    char mqtt_server[60]="sitebuilt.net";
-    char mqtt_port[6]="1884";
 
 
     /*PORTS for the index of the array == the sr#*/
