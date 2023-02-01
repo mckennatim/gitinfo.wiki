@@ -72,30 +72,77 @@ Do additional inserts to allow that app to run in other locations and/or by othe
     'admin'
     );
 
-- Write a project description narrative and identify an `DEVID` for the ESP `DEVIDS` needed, the inputs and outputs for for each device and an `APPID`. Covert description to json file
+- Write a project description narrative and identify an `DEVID` for the ESP `DEVIDS` needed, the inputs and outputs for for each device and an `APPID`. Covert description to .js file
 
-
+      const devs = 
       { 
-        "devs": { 
-          "CYURD127": [
-            {
-              "sr": 0,
-              "label": "contact" ,
-              "desc": "input D5: J10 ",
-              "io": "input",
-              "port": "D4",
-              "srtype": "se"
-            },
-            {
-              "sr": 1,
-              "label": "redLED",
-              "desc": "output D8: p2 ",
-              "io": "output",
-              "port": "D8",
-              "srtype": "se"
-            }
-          ]
+        "CYURD127": [
+          {
+            "sr": 0,
+            "label": "contact" ,
+            "type": "se",
+            "io": "input",
+            "port": "D4",
+          },
+          {
+            "sr": 1,
+            "label": "redLED",
+            "type": "rel",
+            "io": "output",
+            "port": "D8",
+          },
+          {
+            "sr": 2,
+            "label": "greenLED",
+            "type": "rel",
+            "io": "output",
+            "port": "D7",
+          },
+          {
+            "sr":3,
+            "label": "blueLED",
+            "type": "rel",
+            "io": "output",
+            "port": "D6",
+          },
+          {
+            "sr": 4,
+            "label": "strike",
+            "type": "rel",
+            "io": "output",
+            "port": "D1"
+          }
+        ]
+      }
+
+      const zones = 
+      [
+        {
+          "id": "contact",
+          "name": "NC magnetic door contact",
+          "img": "contact.jpg"
+        },
+        {
+          "id": "redLED",
+          "name": "closed & locked: redLED",
+          "img": "redLED.jpg"
+        },
+        {
+          "id": "greenLED",
+          "name": "unlocked: greenLED",
+          "img": "greenLED.jpg"
+        },
+        {
+          "id": "blueLED",
+          "name": "open: blueLED",
+          "img": "blueLED.jpg"
+        },
+        {
+          "id": "strike",
+          "name": "Door Strike",
+          "img": "strike.jpg"
         }
+      ]
 
 CONFIF.cpp and CONFIG.h will need to be modified
 
@@ -109,24 +156,12 @@ CONFIF.cpp and CONFIG.h will need to be modified
       {D2, OUTPUT},
     }
 
-The project must mvp be set up in the database
+The SQL commands to add the app, loc and dev to the `geniot` database are created from `doorStrike.js` data structures. These are converted into SQL commands via `index.js`
 
-    INSERT INTO `devs` (`devid`, devpwd, description, bizid, server,specs,owner)
-    SELECT `devid`,
-          devpwd,
-          description,
-          bizid,
-          server,
-          specs,
-          owner
-    FROM `devices`;
+CONFIG.cpp and CONFIG.h couls also be generated.
 
+The `initialStates` of the app can also be generated via `index.js` and `doorStrike.js`
 
-
-The project app needs to get mvp setup on the frontend.
-
-
-Check that there is full mqtt communication on the mvp before you go 
-build out the changes for this project
+`COMPILE AND RUN` after initialStates is in the app and devs and zones are in app_loc. Now you should see NEW_MAIL request coming into the pio monitor.
 
 Rinse, wash, repeat from IOT to frontend.
