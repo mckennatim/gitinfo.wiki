@@ -18,6 +18,11 @@ Is comprised of
 
 `Authentication Signin` - Either figure out a way to use a hooks2/iot/signin from /v18/iot and similar in production, OR add signin within every app.
 
+## git
+There are two different scripts for a new commit and a copy of tag to tags. For  `fs/iot3` use `git.ps1 o7-tag_name` 
+
+For wsl www projects, use `git.sh o7-tag_name` which is global in `/home/tim/.stripts`
+
 ## steps to begin a project
 ### In the IOTstack
 - Have the most recent, `my` project config that compiles and runs and does most of the things you need in the `my` folder. 
