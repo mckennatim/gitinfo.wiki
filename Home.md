@@ -34,6 +34,8 @@ Site for information on [git](gitonvscode), servers, linux, vscode, backups, cro
 articles
  - [adafruit blog](https://blog.adafruit.com/2022/10/05/the-matter-1-0-internet-of-things-standard-is-finalized-what-next-iot-internetofthings-verge/)
 
+- [react alts] (https://tkdodo.eu/blog/why-react-isnt-dying?ck_subscriber_id=887777172) 
+
 tech
  - [esp](esp)
  - [mesh networks](mesh) 
