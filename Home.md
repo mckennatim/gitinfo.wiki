@@ -40,6 +40,8 @@ tech
  - [OTA](ota)
  - [React & SocketIO](react)
 
+[hardware](hardware)
+
 ## npm @mckennatim/
 
 ## [log](log)   
