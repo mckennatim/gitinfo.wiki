@@ -9,6 +9,7 @@ Site for information on [git](gitonvscode), servers, linux, vscode, backups, cro
   - vpsdimeApps 2-30 104.237.8.53
   - SBiniz 2-75 162.217.250.109
 - [linux](linux)
+- [bash](bash)
 - [vscode](vscode) 
 - [backups](backups) 
 - [cron](cron) 
