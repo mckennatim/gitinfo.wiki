@@ -1,6 +1,9 @@
 < [home](home)
 # vscode
 
+## select column
+
+
 ## setup of colors
 settings/workspace/workbench/edit_in_settings.json/workbench_colorCustomizations
 
