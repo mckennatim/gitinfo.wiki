@@ -9,7 +9,7 @@ Is comprised of
 - MongoDB database (for broker and auth)
 - Authentication Shared by all iot apps and regular apps
 
-## [build system](https://github.com/mckennatim/iot3/blob/main/my/appCreate.md) 
+## [my build system](https://github.com/mckennatim/iot3/blob/main/my/appCreate.md) 
 The project build system creates a custom project based on fs/iot3/my base project. It sets up a new conf/, from which the specifics of the custom project can be specified.
 
 Building a project from my/conf/projectid/  copies the CONFIG.cpp and CONFIG.h files into the my/src directory. It also sends information to the server's database so the project can be identified and authorized by the server.
