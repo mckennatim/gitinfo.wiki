@@ -14,7 +14,7 @@ The project build system creates a custom project based on fs/iot3/my base proje
 
 Building a project from my/conf/projectid/  copies the CONFIG.cpp and CONFIG.h files into the my/src directory. It also sends information to the server's database so the project can be identified and authorized by the server.
 
-Each project has an associated react app. That app uses the information in a initState.js file in the conf directory. That file gest sopied to the react app.
+Each project has an associated react app. That app uses the information in a appInit.js file in the conf directory. That file gets copied to the react app.
 
 Now you go to my/src/main.cpp and tweak it until the it compiles and does what it is supposed to do. From the conf/appid/devid directory you can run 'getMain.js` to have a copy of the tweaked main.cpp file associtaed with each project and device.
 
