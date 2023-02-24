@@ -5,7 +5,9 @@ When in fs, use a PS7 terminal and normal git commands. When in WSL you can use 
 [delete github wiki revisions](https://gist.github.com/hacksalot/72517b9b1c145116e89e)
 
 ## iot projects git scripts
-There are two different scripts for a new commit and a copy of tag to tags. For  `fs/iot3` use `git.ps1 o7-tag_name` 
+There are two different scripts for a new commit and a copy of tag to tags. Keeping the tag names the same between `e://fs/iot3/READMElog.md` and WSL://home/tim/www/react/v18/iot/README.md will keep the fullstack work in sync.
+
+For  `fs/iot3` use `git.ps1 o7-tag_name` 
 
       param ($tag)
       write-host $tag
