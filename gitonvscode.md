@@ -6,16 +6,17 @@ When in fs, use a PS7 terminal and normal git commands. When in WSL you can use 
 
 ## iot projects git scripts
 There are two different scripts for a new commit and a copy of tag to tags. For  `fs/iot3` use `git.ps1 o7-tag_name` 
-`param ($tag)`
-`write-host $tag`
-`$from = "my"`
-`$to = "tags/$tag"`
-`Copy-Item -Path (Get-Item -Path "$from\*" -Exclude ('.pio')).FullName -Destination $to -Recurse -Force`
-`git add . -A`
-`git commit -m"$tag"`
-`git tag $tag`
-`git push`
-`git push --tags`
+
+      param ($tag)
+      write-host $tag
+      $from = "my"
+      $to = "tags/$tag"
+      Copy-Item -Path (Get-Item -Path "$from\*" -Exclude ('.pio')).FullName -Destination $to -Recurse -Force
+      git add . -A
+      git commit -m"$tag"
+      git tag $tag
+      git push
+      git push --tags
 
 
 For wsl www projects, use `git.sh o7-tag_name` which is global in `/home/tim/.scripts`
