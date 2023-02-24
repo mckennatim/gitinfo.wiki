@@ -9,6 +9,8 @@ Is comprised of
 - MongoDB database (for broker and auth)
 - Authentication Shared by all iot apps and regular apps
 
+## [build system](https://github.com/mckennatim/iot3/blob/main/my/appCreate.md) 
+
 
 ## incremental improvement 1/23
 
