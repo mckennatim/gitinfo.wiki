@@ -20,6 +20,9 @@ Site for information on [git](gitonvscode), servers, linux, vscode, backups, cro
 - [node](node)
 - [mongo](mongo)
 
+## languages
+- [c++](c++)
+
 ## apps
  - [services](services)
  - [js webpack react babel ts build chains](buildchain)
