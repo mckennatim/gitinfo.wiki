@@ -2,8 +2,8 @@
 # vscode
 
 ## select column
-
-
+ shift alt then drag
+ 
 ## setup of colors
 settings/workspace/workbench/edit_in_settings.json/workbench_colorCustomizations
 
