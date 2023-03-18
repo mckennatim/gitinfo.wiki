@@ -21,7 +21,7 @@ Site for information on [git](gitonvscode), servers, linux, vscode, backups, cro
 - [mongo](mongo)
 
 ## languages
-- [c++](c++)
+- [c++](c)
 - [markdown](markdown)
 ## apps
  - [services](services)
