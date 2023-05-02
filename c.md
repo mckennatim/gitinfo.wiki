@@ -10,6 +10,6 @@ random `rand()%(max-min + 1) + min;`
 ## preprocessor
 * [#ifdef - #ifndef - #elseif - #elif - #else - #endif](http://www.people.vcu.edu/~jsiebers/mcnpinfo/dcomment/manual/node9.html)
 * [or conditional](https://stackoverflow.com/questions/2998864/how-to-add-a-or-condition-in-ifdef)
-
+* [gnu docs](https://gcc.gnu.org/onlinedocs/cpp/Ifdef.html)
 
 ## refs
